@@ -1,0 +1,12 @@
+{
+  "items": [
+    {
+      "src": "assets/images/profile.webp",
+      "caption": "Professional Portrait"
+    },
+    {
+      "src": "assets/images/beach-profile.webp",
+      "caption": "Outdoor Portrait"
+    }
+  ]
+}

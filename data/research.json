@@ -1,0 +1,55 @@
+{
+  "items": [
+    {
+      "title": "Pharmacology",
+      "description": "Academic specialization documented in institutional records, with scholarly work covering drug action, therapeutic activity and pharmacological evaluation."
+    },
+    {
+      "title": "Toxicology",
+      "description": "Research themes include the assessment of substance-related effects and toxicological considerations in biological systems."
+    },
+    {
+      "title": "Pharmaceutical Sciences",
+      "description": "A broader academic discipline connecting pharmaceutical research, medicinal compounds and scientific evaluation."
+    },
+    {
+      "title": "Academic Leadership & Research",
+      "description": "A focus on academic development, research activity and scholarly collaboration, as described in the supplied reference website."
+    }
+  ],
+  "publications": [
+    {
+      "title": "Analgesic and Anti-Inflammatory Activity of Pinus roxburghii Sarg.",
+      "authors": "Dhirender Kaushik, Ajay Kumar, Pawan Kaushik and A. C. Rana",
+      "journal": "Advances in Pharmacological Sciences",
+      "year": "2012",
+      "doi": "10.1155/2012/245431",
+      "url": "https://doi.org/10.1155/2012/245431"
+    },
+    {
+      "title": "Ethnobotany and phytopharmacology of Pinus roxburghii Sargent: a plant review",
+      "authors": "Pawan Kaushik, Dhirender Kaushik and Sukhbir Lal Khokra",
+      "journal": "Journal of Integrative Medicine",
+      "year": "2013",
+      "doi": "10.3736/jintegrmed2013053",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24299601/"
+    },
+    {
+      "title": "Ameliorative effect of ellagic acid and Vitamin C against malathion-induced toxicity in testis of adult Wistar rats",
+      "authors": "Rahul Gupta, Tinku Gupta and Dhirender Kaushik",
+      "journal": "Journal of Biochemical and Molecular Toxicology",
+      "year": "2023",
+      "doi": "10.1002/jbt.23314",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36650745/"
+    },
+    {
+      "title": "Current pharmacological and phytochemical studies of the plant Alpinia galanga",
+      "authors": "Dhirender Kaushik and co-authors",
+      "journal": "Journal of Chinese Integrative Medicine",
+      "year": "2011",
+      "doi": "10.3736/jcim20111004",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22015185/"
+    }
+  ],
+  "sourceNote": "Selected records identified through publisher and PubMed pages. Verify author identity and final publication list against the client’s preferred author profile before treating this as a complete bibliography."
+}
